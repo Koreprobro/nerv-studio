@@ -1,5 +1,9 @@
 # nerv-studio
 
+> **Archived.** The project is retired: its ground is now covered by OpenCode +
+> [narcolepsy](https://github.com/Koreprobro/narcolepsy) (KV parking, GPU waves) and the nerv CLI tooling.
+> Kept as a record of the design; further development is not planned.
+
 **Русский вариант: [README.ru.md](README.ru.md)**
 
 **nerv** is an omni-channel AI studio. A human is the **client** who issues a

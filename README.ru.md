@@ -1,5 +1,9 @@
 # nerv-studio
 
+> **В архиве.** Проект закрыт: его территорию покрывают OpenCode +
+> [narcolepsy](https://github.com/Koreprobro/narcolepsy) (парковка KV, GPU-волны) и штатные CLI-инструменты nerv.
+> Дальнейшее развитие не планируется, репозиторий оставлен как запись дизайна.
+
 **English version: [README.md](README.md)**
 
 **nerv** — омниканальная AI-студия. Человек — **клиент**, он заказывает;
